@@ -1,0 +1,13 @@
+name: ci-pipeline
+
+
+on:
+  push
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+    steps:
+      - run : echo "Building"
+        name: Building the code for testing
